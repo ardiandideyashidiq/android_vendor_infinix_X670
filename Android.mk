@@ -8,7 +8,7 @@ ifeq ($(TARGET_DEVICE),X670)
 
 $(call add-radio-file-sha1-checked,radio/gz.img,77b38225c4aa095805a6f72b704ca13fffe2c4df)
 $(call add-radio-file-sha1-checked,radio/lk.img,65c8a1994a087ef6d88458c8b2229bbd78443f09)
-$(call add-radio-file-sha1-checked,radio/logo.img,e771af24eaadf6f0b94bdd2a48bd05c825a2c70e)
+$(call add-radio-file-sha1-checked,radio/logo.img,d127eb5b1b631cd2ec870fe828cf40df19f57c17)
 $(call add-radio-file-sha1-checked,radio/md1img.img,5611d89ccac499b927082ce9166d3b46ca57e3a9)
 $(call add-radio-file-sha1-checked,radio/pi_img.img,488f4f4928dab2cb2f974a1bbf9154f5eaddaaeb)
 $(call add-radio-file-sha1-checked,radio/preloader_raw.img,2f5103e020fa73dc6cd1d474082181163c09a494)

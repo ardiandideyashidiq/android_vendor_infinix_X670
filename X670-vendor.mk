@@ -1075,7 +1075,6 @@ PRODUCT_PACKAGES += \
     libwa_calibrationtool_as2 \
     libwideselfie \
     libzbar \
-    TranssionCamera \
     android.hardware.neuralnetworks@1.3-service-mtk-gpu.xml \
     gnss-mtk.xml \
     gnss@2.1-service.xml \
