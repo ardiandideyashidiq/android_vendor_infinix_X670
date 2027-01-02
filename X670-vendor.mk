@@ -127,7 +127,6 @@ PRODUCT_COPY_FILES += \
     vendor/infinix/X670/proprietary/vendor/etc/anc_siq/superiq_model_s5kjn1_17201711_back_g9xb:$(TARGET_COPY_OUT_VENDOR)/etc/anc_siq/superiq_model_s5kjn1_17201711_back_g9xb \
     vendor/infinix/X670/proprietary/vendor/etc/armnn_app.config:$(TARGET_COPY_OUT_VENDOR)/etc/armnn_app.config \
     vendor/infinix/X670/proprietary/vendor/etc/audio_device.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_device.xml \
-    vendor/infinix/X670/proprietary/vendor/etc/audio_effects.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_effects.xml \
     vendor/infinix/X670/proprietary/vendor/etc/audio_em.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_em.xml \
     vendor/infinix/X670/proprietary/vendor/etc/audio_param/AudioParamOptions.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/AudioParamOptions.xml \
     vendor/infinix/X670/proprietary/vendor/etc/audio_param/AudioParamOptions_vext.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio_param/AudioParamOptions_vext.xml \
@@ -812,6 +811,7 @@ PRODUCT_PACKAGES += \
     libdip_imem \
     libdip_postproc \
     libdts-eagle-shared \
+    libdtsdsec \
     libeffecthal.base \
     libeyedetector \
     libfacesattribute \
